@@ -1,0 +1,14 @@
+/Users/arnold/RiderProjects/Week14-OOP/Week14-OOP/bin/Debug/net8.0/Week14-OOP
+/Users/arnold/RiderProjects/Week14-OOP/Week14-OOP/bin/Debug/net8.0/Week14-OOP.deps.json
+/Users/arnold/RiderProjects/Week14-OOP/Week14-OOP/bin/Debug/net8.0/Week14-OOP.runtimeconfig.json
+/Users/arnold/RiderProjects/Week14-OOP/Week14-OOP/bin/Debug/net8.0/Week14-OOP.dll
+/Users/arnold/RiderProjects/Week14-OOP/Week14-OOP/bin/Debug/net8.0/Week14-OOP.pdb
+/Users/arnold/RiderProjects/Week14-OOP/Week14-OOP/obj/Debug/net8.0/Week14-OOP.GeneratedMSBuildEditorConfig.editorconfig
+/Users/arnold/RiderProjects/Week14-OOP/Week14-OOP/obj/Debug/net8.0/Week14-OOP.AssemblyInfoInputs.cache
+/Users/arnold/RiderProjects/Week14-OOP/Week14-OOP/obj/Debug/net8.0/Week14-OOP.AssemblyInfo.cs
+/Users/arnold/RiderProjects/Week14-OOP/Week14-OOP/obj/Debug/net8.0/Week14-OOP.csproj.CoreCompileInputs.cache
+/Users/arnold/RiderProjects/Week14-OOP/Week14-OOP/obj/Debug/net8.0/Week14-OOP.dll
+/Users/arnold/RiderProjects/Week14-OOP/Week14-OOP/obj/Debug/net8.0/refint/Week14-OOP.dll
+/Users/arnold/RiderProjects/Week14-OOP/Week14-OOP/obj/Debug/net8.0/Week14-OOP.pdb
+/Users/arnold/RiderProjects/Week14-OOP/Week14-OOP/obj/Debug/net8.0/Week14-OOP.genruntimeconfig.cache
+/Users/arnold/RiderProjects/Week14-OOP/Week14-OOP/obj/Debug/net8.0/ref/Week14-OOP.dll
